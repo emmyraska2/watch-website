@@ -1,0 +1,112 @@
+
+.details-container  {
+    padding: 20px;
+    margin-bottom: 50px;
+    position: relative;
+    height: 100vh;
+    
+}
+.img-small {
+    height: 350px;
+}
+.details-img-container {
+    display: flex;
+    gap: 20px;
+}
+.details-text {
+    font-size: 1.9rem;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+p {
+    font-size: 1.2rem;
+    
+}
+.sold-out {
+    color: red;
+    font-weight: 600;
+    border: none;
+    padding: 10px
+}
+
+.details-bottom-container {
+    position: absolute;
+   right: 5px;
+  margin-top: 800px;
+ 
+  width: 70%;
+}
+.heading-bottom {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    border-left: 5px solid rgb(183, 71, 6);
+}
+li {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.details-contact-container {
+    position: absolute;
+    overflow: hidden;
+    margin-top: 1200px;
+    background-color: lightgray;
+    width: 90%;
+    text-align: center;
+   
+    
+}
+.questions {
+    font-size: 2.6rem;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    
+}
+.btn {
+    background-color: rgb(183, 148, 6);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 0px;
+    transition: background-color 0.25s;
+}
+.btn:hover {
+  background-color: rgb(223, 197, 93);
+}
+.btn:active {
+    background-color: rgb(110, 89, 6);
+}
+
+.shipping-details {
+    margin-top: 100px;
+    border: 1px solid lightgray;
+    padding-left: 10px
+}
+
+.shipping-details-text {
+    background: gray;
+    width: 20%;
+    color: white;
+    text-wrap: nowrap;
+}
+
+.buy {
+    margin-top: 90px;
+    background: lightgray;
+    padding: 20px;
+    width: 90%;
+    
+
+}
+.buy-text {
+    border-bottom: 1px solid rgb(179, 168, 168);
+    font-size: 50px;
+    font-weight: bold;
+}
+

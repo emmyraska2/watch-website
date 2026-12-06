@@ -9,6 +9,10 @@
      mix-blend-mode: multiply;
     
 }
+.watch-collection-text p {
+    height: 40px;
+    margin-bottom: 10px;
+}
 
 .watch-big-img-text-container {
      display: flex;
@@ -130,6 +134,7 @@ a {
 
 .watch-collection-text {
     margin-left: 10px;
+   
 }
 @media screen and (min-width: 800px) {
     .watch-collection-container {

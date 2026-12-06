@@ -48,10 +48,12 @@ body {
 .input {
     width: 100%;
     border: none;
+    outline: none;
 }
 .search-icon {
   position: absolute;
   top: 12px;
+  left: 0;
 }
 
 .cart-container {

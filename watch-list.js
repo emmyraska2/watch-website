@@ -3,7 +3,7 @@ export const index = [
      {
         id: '1a',
         name: 'portofino authomatic diamond watch',
-        image: 'images/IMG_20261202_105554_676.jpg',
+        image: 'images/watch12.jpg',
         condition: 'Good(with medium wear)',
         CaseSize: '37mm',
         thickness: '10.8-11 mm',
